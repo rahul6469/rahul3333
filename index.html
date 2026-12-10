@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Rahul Kumar — Associate Engineer L2</title>
+
+  <meta name="description"
+        content="Rahul Kumar – Systems Engineer specializing in L2 Production Support, DTCC regulatory reporting, monitoring, and site reliability." />
+
+  <link rel="stylesheet" href="./index.css" />
+
+  <script type="module"
+          src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule
+          src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body class="no-js">
+<main class="app">
+
+  <!-- ================= Sidebar ================= -->
+  <aside class="sidebar" data-sidebar>
+    <div class="sidebar-info">
+      <figure class="avatar-box">
+        <img src="assets/avatar.png" alt="Rahul Kumar" />
+      </figure>
+      <h1 class="name">Rahul Kumar</h1>
+      <p class="title">Associate Engineer L2</p>
+      
+      <button class="info_more-btn" data-sidebar-btn>
+        <span>Show Contacts</span>
+        <ion-icon class="chev" name="chevron-down-outline"></ion-icon>
+      </button>
+    </div>
+        <div class="sidebar-info_more" data-sidebar-more>
+      <div class="separator"></div>
+
+      <ul class="contacts-list">
+        <li class="contact-item">
+          <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+          <div>
+            <p class="contact-title">Email</p>
+            <a class="contact-link" href="mailto:manishrahul3333@gmail.com">
+              manishrahul3333@gmail.com
+            </a>
+          </div>
+        </li>
+
+        <li class="contact-item">
+          <div class="icon-box"><ion-icon name="call-outline"></ion-icon></div>
+          <div>
+            <p class="contact-title">Phone</p>
+            <a class="contact-link" href="tel:+917645959259">
+              +91 7645959259
+            </a>
+          </div>
+        </li>
+
+        <li class="contact-item">
+          <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+          <div>
+            <p class="contact-title">Location</p>
+            <address>Bengaluru, Karnataka</address>
+          </div>
+        </li>
+      </ul>
+
+      <a class="resume-btn" href="assets/resume.pdf" download>
+        <ion-icon name="download-outline"></ion-icon>
+        Download Resume
+      </a>
+
+      <ul class="social-list">
+        <li>
+          <a href="https://www.linkedin.com/in/rahul3333" target="_blank" rel="noopener">
+            <ion-icon name="logo-linkedin"></ion-icon>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/rahul6469" target="_blank" rel="noopener">
+            <ion-icon name="logo-github"></ion-icon>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- ================= Main Content ================= -->
+  <div class="main-content">
+
+<!-- Navbar -->
+<nav class="navbar">
+  <ul class="navbar-list" id="navbarList">
+    <li><button class="navbar-link active" data-nav-link data-target="about">About</button></li>
+    <li><button class="navbar-link" data-nav-link data-target="resume">Resume</button></li>
+    <li><button class="navbar-link" data-nav-link data-target="projects">Projects</button></li>
+    <li><button class="navbar-link" data-nav-link data-target="certifications">Certifications</button></li>
+    <li><button class="navbar-link" data-nav-link data-target="contact">Contact</button></li>
+
+    <!-- ✅ PUSHES NEXT ITEM TO FAR RIGHT -->
+    <li class="nav-spacer"></li>
+
+    <!-- ✅ THEME TOGGLE AT RIGHT -->
+<li class="theme-menu">
+  <button id="themeBtn" class="navbar-link theme-btn" type="button" aria-haspopup="true" aria-expanded="false">
+    <span id="themeBtnIcon">🖥️</span>
+    <span id="themeBtnLabel">System</span>
+    <span class="theme-caret">▾</span>
+  </button>
+
+  <div id="themeDropdown" class="theme-dropdown" role="menu" aria-label="Theme menu">
+    <button class="theme-option" type="button" data-theme-mode="system" role="menuitem">
+      🖥️ <span>System Default</span>
+    </button>
+    <button class="theme-option" type="button" data-theme-mode="light" role="menuitem">
+      ☀️ <span>Light</span>
+    </button>
+    <button class="theme-option" type="button" data-theme-mode="dark" role="menuitem">
+      🌙 <span>Dark</span>
+    </button>
+  </div>
+</li>
+
+    <div class="nav-indicator"></div>
+  </ul>
+</nav>
+
+      <!-- ================= About ================= -->
+      <article class="page card active" data-page="about">
+        <div class="section-header">
+          <div class="section-icon">👤</div>
+          <h2 class="article-title">About me</h2>
+        </div>
+
+<p class="about-lead">
+  I’m <strong>Rahul Kumar</strong>, a <strong>Associate Engineer L2</strong> working in
+  <strong>L2 Application Support</strong> and <strong>production reliability</strong>
+  for enterprise‑scale, cloud‑hosted platforms. My work spans complex client
+  environments including <strong>DTCC</strong>, <strong>MSO–NOC</strong>, and the
+  <strong>Delta Capita (DC)</strong> project, where system availability, data
+  accuracy, and operational resilience are critical.
+</p>
+
+<p>
+  I primarily support applications deployed across <strong>multi‑cloud
+  environments (Azure, AWS, and GCP)</strong>, with a strong focus on stability,
+  monitoring, and incident response. I handle <strong>P1–P3 production incidents</strong>
+  end‑to‑end, performing investigation, root cause analysis (RCA), and coordinated
+  recovery while ensuring adherence to <strong>SLA</strong>, <strong>SLO</strong>,
+  and <strong>ITIL‑aligned</strong> support processes.
+</p>
+
+<p>
+  A key part of my role involves supporting <strong>DTCC / DC regulatory reporting
+  and trade processing workflows</strong>, including platforms such as
+  <strong>CMRS and ReportHub</strong>. I work on trade lifecycle monitoring,
+  reconciliation, and exception analysis to ensure reporting accuracy, consistency,
+  and audit readiness within highly regulated environments.
+</p>
+
+<p>
+  My troubleshooting approach is deeply <strong>data‑driven</strong>. I use
+  <strong>SQL</strong>, <strong>Azure Data Explorer (ADX)</strong>, and
+  <strong>Azure Cosmos DB</strong> to analyze large datasets, identify discrepancies,
+  validate processing behavior, and isolate application‑level or data‑level issues.
+  This allows me to resolve problems systematically rather than relying on
+  temporary workarounds.
+</p>
+
+<p>
+  From an observability standpoint, I work extensively with
+  <strong>Grafana</strong> and <strong>Application Insights</strong> to monitor
+  application health, tune alerts, reduce noise, and improve detection time during
+  production issues. I also develop automation scripts using
+  <strong>Python and SQL</strong> to streamline repetitive operational tasks,
+  improve consistency, and reduce manual intervention in day‑to‑day support
+  activities.
+</p>
+
+<p>
+  I hold a <strong>B.Tech in Computer Science Engineering (AI &amp; ML)</strong>
+  from <strong>M.S. Ramaiah University of Applied Sciences</strong>. Alongside my
+  application support responsibilities, I continue to strengthen my expertise in
+  <strong>cloud operations</strong>, monitoring, automation, and modern data
+  platforms through hands‑on work and continuous professional learning.
+</p>        
+        <!-- What I'm Doing -->
+         <div class="section-header">
+  <div class="section-icon">🛠️</div>
+  <h2 class="article-title">What I’m Doing</h2>
+</div>
+<div class="doing-grid">
+
+  <div class="doing-card reveal">
+    <div class="doing-icon"><ion-icon name="cloud-outline"></ion-icon></div>
+    <h4>Multi‑Cloud Operations (Azure · AWS · GCP)</h4>
+    <p>Supporting production workloads across multi‑cloud environments with reliability and operational resilience.</p>
+  </div>
+
+  <div class="doing-card reveal">
+    <div class="doing-icon"><ion-icon name="alert-circle-outline"></ion-icon></div>
+    <h4>Incident Response & ITIL (P1–P3)</h4>
+    <p>Handling end‑to‑end incident triage, escalation, and RCA using ITIL‑aligned processes and SLA/SLO discipline.</p>
+  </div>
+
+  <div class="doing-card reveal">
+    <div class="doing-icon"><ion-icon name="pulse-outline"></ion-icon></div>
+    <h4>Observability & Monitoring</h4>
+    <p>Building and tuning monitoring using Grafana and telemetry to improve signal quality and reduce response time.</p>
+  </div>
+
+  <div class="doing-card reveal">
+    <div class="doing-icon"><ion-icon name="search-outline"></ion-icon></div>
+    <h4>Data Investigation (SQL · ADX · Cosmos DB)</h4>
+    <p>Performing deep production investigations using SQL, ADX, and Cosmos DB to detect discrepancies and validate behavior.</p>
+  </div>
+
+  <div class="doing-card reveal">
+    <div class="doing-icon"><ion-icon name="code-slash-outline"></ion-icon></div>
+    <h4>Automation & Operational Efficiency</h4>
+    <p>Automating repetitive support tasks using Python and SQL to reduce manual effort and improve consistency.</p>
+  </div>
+
+  <div class="doing-card reveal">
+    <div class="doing-icon"><ion-icon name="shield-checkmark-outline"></ion-icon></div>
+    <h4>Regulatory Reporting Support (ReportHub)</h4>
+    <p>Supporting DTCC/DC reporting workflows (CMRS/ReportHub) including reconciliation and audit‑readiness operations.</p>
+  </div>
+
+</div>
+        </section>
+      </article>
+
+      <!-- ================= Resume ================= -->
+      <article class="page card" data-page="resume">
+
+        <h2 class="article-title">Resume</h2>
+
+        <div class="resume-tabs">
+          <button class="resume-tab active" data-resume-tab="experience">Experience</button>
+          <button class="resume-tab" data-resume-tab="skills">Skills</button>
+          <button class="resume-tab" data-resume-tab="education">Education</button>
+          <button class="resume-tab" data-resume-tab="awards">Honors & Awards</button>
+        </div>
+
+        <!-- Experience -->
+        <div class="resume-section active" data-resume-section="experience">
+          <section class="timeline">
+
+    <header class="timeline-header">
+      <div class="timeline-icon">💼</div>
+      <h3>Experience</h3>
+    </header>
+<div class="timeline-item reveal">
+  <span class="timeline-dot"></span>
+  <div class="timeline-content">
+    <h4>Associate Engineer L2</h4>
+    <p class="timeline-org">Publicis Sapient · DC Project</p>
+    <span class="timeline-period">Jul 2026 – Present</span>
+
+    <ul>
+      <li>Led end-to-end incident management and advanced troubleshooting for critical production issues, ensuring rapid resolution and minimal business impact.</li>
+      <li>Provided L2 support for DTCC ReportHub and Delta Capita regulatory reporting platforms, maintaining high service availability and reporting accuracy.</li>
+      <li>Managed DTCC trade reporting, reconciliation, and regulatory reporting workflows using CMRS/ReportHub, ensuring compliance and data integrity across financial systems.</li>
+      <li>Performed large-scale data investigations using SQL, Cosmos DB, Azure Data Explorer (ADX), and data lake technologies to identify discrepancies, analyze reporting failures, and determine root causes.</li>
+      <li>Conducted detailed Root Cause Analysis (RCA) and collaborated with development teams to implement permanent fixes, reducing recurring incidents and improving platform stability.</li>
+      <li>Designed and implemented automation solutions using Python and SQL, streamlining operational processes and reducing manual effort.</li>
+      <li>Partnered with development, infrastructure, cloud operations, and business stakeholders to deliver service improvements and support business-critical regulatory reporting functions.</li>
+      <li>Ensured adherence to ITIL best practices, regulatory requirements, and SLA commitments while supporting high-volume transaction and reporting systems.</li>
+    </ul>
+  </div>
+</div>
+            
+<div class="timeline-item reveal">
+  <span class="timeline-dot"></span>
+  <div class="timeline-content">
+    <h4>Associate Engineer L1</h4>
+    <p class="timeline-org">Publicis Sapient · DTCC Project & MSO-NOC</p>
+    <span class="timeline-period">Jan 2025 – Jul 2026</span>
+
+    <ul>
+      <li>Provided 24×7 Production Support and MSO-NOC operations across Azure, AWS, and GCP environments, ensuring high availability and operational resilience of business-critical applications.</li>
+      <li>Monitored applications, cloud infrastructure, and batch processes using ServiceNow, Jira, Zoho, and Grafana, proactively identifying and escalating operational issues.</li>
+      <li>Performed incident monitoring, triage, troubleshooting, ticket management, and stakeholder communication while consistently meeting SLA commitments for P1-P3 incidents.</li>
+      <li>Supported DTCC regulatory reporting and trade reconciliation processes using CMRS/ReportHub, ensuring reporting accuracy, compliance, and data integrity.</li>
+      <li>Conducted SQL, Azure Data Explorer (ADX), and Cosmos DB investigations to identify root causes and resolve production issues efficiently.</li>
+      <li>Executed production health checks, service validations, and operational monitoring activities to maintain system stability and business continuity.</li>
+      <li>Collaborated with cross-functional teams to troubleshoot production incidents, minimize service disruptions, and support timely issue resolution.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="timeline-item reveal">
+  <span class="timeline-dot"></span>
+  <div class="timeline-content">
+    <h4>Junior Associate Engineer</h4>
+    <p class="timeline-org">Publicis Sapient</p>
+    <span class="timeline-period">Jul 2024 – Dec 2024</span>
+
+    <ul>
+      <li>Supported transaction reporting workflows and operational validation processes to ensure data accuracy and regulatory compliance.</li>
+      <li>Performed reconciliation and validation of financial datasets, identifying and resolving discrepancies across multiple data sources.</li>
+      <li>Analyzed structured client data to detect anomalies, data quality issues, and reporting inconsistencies.</li>
+      <li>Collaborated with senior stakeholders and cross-functional teams to support client deliverables</li>
+    </ul>
+  </div>
+</div>
+
+<div class="timeline-item reveal">
+  <span class="timeline-dot"></span>
+  <div class="timeline-content">
+    <h4>Engineering Intern</h4>
+    <p class="timeline-org">Publicis Sapient</p>
+    <span class="timeline-period">Jan 2024 – Jul 2024</span>
+
+    <ul>
+      <li>Monitored enterprise applications and system health using ServiceNow, Jira, Zoho, and Grafana.</li>
+      <li>Assisted in incident management, troubleshooting, and operational support to ensure service reliability.</li>
+      <li>Supported data analysis, documentation, and reporting activities to facilitate business and technical operations.</li>
+      <li>Gained hands-on experience working in a consulting-driven environment with strict delivery timelines and client-focused objectives.</li>
+      <li>Collaborated with cross-functional teams to track issues, document resolutions, and improve operational processes.</li>
+    </ul>
+  </div>
+</div>
+          </section>
+        </div>
+<!-- Skills -->
+        <div class="resume-section" data-resume-section="skills">
+
+  <div class="section-header">
+    <div class="section-icon">🧠</div>
+    <h3 class="article-title">Skills</h3>
+  </div>
+
+
+  <ul class="skills-pills">
+    <!-- Cloud / Platforms -->
+    <li>Azure</li>
+    <li>AWS</li>
+    <li>GCP</li>
+
+    <!-- Monitoring / Observability -->
+    <li>Grafana</li>
+    <li>Application Insights</li>
+    <li>Zoho (Monitoring & Dashboarding)</li>
+
+    <!-- ITSM / Ops -->
+    <li>ServiceNow (ITIL)</li>
+    <li>Jira</li>
+    <li>Incident / Problem / Change Management</li>
+    <li>SLA / SLO</li>
+    <li>Root Cause Analysis (RCA)</li>
+
+    <!-- Data / Investigation -->
+    <li>MySQL / SQL</li>
+    <li>Azure Data Explorer (ADX)</li>
+    <li>Azure Cosmos DB</li>
+    <li>Data Reconciliation</li>
+    <li>Data Recovery Techniques</li>
+
+    <!-- Systems / Tools -->
+    <li>Red Hat Linux</li>
+    <li>Virtual Machines</li>
+    <li>Bitbucket (Version Control)</li>
+
+    <!-- Domain -->
+    <li>DTCC / DC Regulatory Reporting</li>
+    <li>ReportHub (Trade Monitoring)</li>
+    <li>Trade Lifecycle / Workflow Monitoring</li>
+
+    <!-- Automation / Programming -->
+    <li>Python</li>
+    <li>Java</li>
+    <li>SQL (Scripting & Automation)</li>
+    <li>Manual Testing / System Testing</li>
+  </ul>
+
+</div>
+        <!-- Education -->
+        <div class="resume-section" data-resume-section="education">
+          <section class="timeline">
+   <header class="timeline-header">
+      <div class="timeline-icon">🎓</div>
+      <h3>Education</h3>
+    </header>
+            <div class="timeline-item reveal">
+              <span class="timeline-dot"></span>
+              <div class="timeline-content">
+                <h4>B.Tech – Computer Science (AI & ML)</h4>
+                <p class="timeline-org">MS Ramaiah University</p>
+                <span class="timeline-period">2020 – 2024</span>
+                <span class="edu-score">CGPA: 7.37</span>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <span class="timeline-dot"></span>
+              <div class="timeline-content">
+                <h4>Intermediate (12th)</h4>
+                <p class="timeline-org">Guru Gobind Singh Public School</p>
+<span class="timeline-period">2020</span>
+<span class="edu-score">Percentage: 79%</span>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+  <span class="timeline-dot"></span>
+  <div class="timeline-content">
+    <h4>Matriculation (10th)</h4>
+    <p class="timeline-org">Guru Gobind Singh Public School</p>
+<span class="timeline-period">2018</span>
+<span class="edu-score">Percentage: 85%</span>
+  </div>
+</div>
+          </section>
+        </div>
+<!-- Honors & Awards -->
+<div class="resume-section" data-resume-section="awards">
+
+  <section class="timeline">
+    <header class="timeline-header">
+      <div class="timeline-icon award">🏆</div>
+      <h3>Honors & Awards</h3>
+    </header>
+
+    <div class="timeline-item reveal">
+      <span class="timeline-dot"></span>
+      <div class="timeline-content">
+        <h4>On The Spot Award</h4>
+        <p class="timeline-org">Publicis Sapient</p>
+        <span class="timeline-period">Apr 2026</span>
+
+        <ul>
+          <li>
+            Recognized for outstanding contribution, ownership, and dedication in delivering high-quality results and supporting critical business objectives.
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+      </article>
+
+      <!-- ================= Projects ================= -->
+      <article class="page card" data-page="projects">
+        <div class="section-header">
+          <div class="section-icon">📂</div>
+          <h2 class="article-title">Projects</h2>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+      </article>
+
+      <!-- ================= Certifications ================= -->
+      <article class="page card" data-page="certifications">
+        <div class="section-header">
+          <div class="section-icon">📜</div>
+          <h2 class="article-title">Certifications</h2>
+        </div>
+
+        <div class="cert-grid">
+
+    <!-- Cloud & DevOps -->
+    <button type="button" class="cert-card">
+      <span class="cert-badge aws">AWS</span>
+      <p>AWS SimuLearn: Cloud Practitioner</p>
+    </button>
+
+    <button type="button" class="cert-card">
+      <span class="cert-badge azure">Azure</span>
+      <p>Azure Cloud Adoption Framework (CAF) & Landing Zones</p>
+    </button>
+
+    <button type="button" class="cert-card">
+      <span class="cert-badge gcp">GCP</span>
+      <p>Google Cloud Platform Fundamentals</p>
+    </button>
+
+    <button type="button" class="cert-card">
+      <span class="cert-badge oracle">Oracle</span>
+      <p>OCI 2025 – AI Foundations Associate</p>
+    </button>
+
+    <button type="button" class="cert-card">
+      <span class="cert-badge devops">DevOps</span>
+      <p>Azure DevOps Bootcamp (AZ‑400)</p>
+    </button>
+
+    <!-- ITSM / Platforms -->
+    <button type="button" class="cert-card">
+      <span class="cert-badge itil">ITIL</span>
+      <p>ITIL® 4 Foundation</p>
+    </button>
+
+    <button type="button" class="cert-card">
+      <span class="cert-badge servicenow">ServiceNow</span>
+      <p>ServiceNow System Administrator</p>
+    </button>
+
+    <!-- Data / AI -->
+    <button type="button" class="cert-card">
+      <span class="cert-badge python">Python</span>
+      <p>ETL using Python: MySQL to BigQuery</p>
+    </button>
+
+    <button type="button" class="cert-card">
+      <span class="cert-badge mongodb">MongoDB</span>
+      <p>MongoDB Python Developer Path</p>
+    </button>
+
+    <button type="button" class="cert-card">
+      <span class="cert-badge ai">AI</span>
+      <p>Machine Learning Pipelines with Azure ML</p>
+    </button>
+
+    <!-- GenAI -->
+    <button type="button" class="cert-card">
+      <span class="cert-badge genai">GenAI</span>
+      <p>Career Essentials in Generative AI</p>
+    </button>
+
+    <button type="button" class="cert-card">
+      <span class="cert-badge genai">GenAI</span>
+      <p>Agentic AI Fundamentals & Product Design</p>
+    </button>
+
+    <button type="button" class="cert-card">
+      <span class="cert-badge security">Security</span>
+      <p>Generative AI for Risk & Cybersecurity</p>
+    </button>
+
+  </div>
+      </article>
+
+      <!-- ================= Contact ================= -->
+     <!-- ================= Contact ================= -->
+<article class="page card" data-page="contact">
+
+  <div class="section-header">
+    <div class="section-icon">📍</div>
+    <h2 class="article-title">Contact</h2>
+  </div>
+
+  <!-- Map -->
+<div class="contact-map">
+  <iframe
+    src="https://www.google.com/maps?q=Bengaluru,Karnataka&output=embed"
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+<!-- Contact Form -->
+<form
+  id="contactForm"
+  class="contact-form"
+  method="POST"
+  action="https://formspree.io/f/mwvabjnq">
+
+  <h3>Contact Form</h3>
+
+  <input
+    type="text"
+    name="name"
+    placeholder="Full name"
+    required />
+
+  <input
+    type="email"
+    name="email"
+    placeholder="Email address"
+    required />
+
+  <textarea
+    name="message"
+    rows="5"
+    placeholder="Your message"
+    required></textarea>
+
+  <button type="submit">✈️ Send Message</button>
+
+  <p
+    id="formSuccess"
+    style="display:none; color:#38bdf8; font-weight:700;">
+    ✅ Message sent successfully!
+  </p>
+
+</form>
+    </div>
+  </div>
+</main>
+
+<script src="./index.js" defer></script>
+</body>
+</html>
